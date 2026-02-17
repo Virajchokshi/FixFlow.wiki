@@ -14,7 +14,7 @@
   |   |   |  
 -- | -- | -- | --
 <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
-Viraj Rajeshkumar Chokshi | Harshil Hiteshbhai Goti | Krish Kanubhai Jasani | Shriken Jigar Patel
+Harshil Hiteshbhai Goti | Shriken Jigar Patel | Viraj Rajeshkumar Chokshi | Krish Kanubhai Jasani
 Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & QA Lead
 📧 Email | 📧 Email | 📧 Email | 📧 Email
 
