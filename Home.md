@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>FixFlow</h1>
 <h3>Seamless Solutions. Smarter Spaces.</h3>
 <hr>
-<p><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&amp;q=80" alt="FixFlow Banner"></p>
+<p><img src="https://github.com/Virajchokshi/FixFlow/blob/main/Fixflow.png" alt="FixFlow Banner"></p>
 <hr>
 <h1>📋 Project Description</h1>
 <p>FixFlow is a modern, mobile-responsive Maintenance Management System (CMMS) designed for high-density residential facilities like university dorms and apartment complexes.</p>
@@ -13,7 +13,7 @@
 
   |   |   |  
 -- | -- | -- | --
-<img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
+<img src="https://github.com/Virajchokshi/FixFlow/blob/main/viraj.jpg" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
 Harshil Hiteshbhai Goti | Shriken Jigar Patel | Viraj Rajeshkumar Chokshi | Krish Kanubhai Jasani
 Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & QA Lead
 📧 Email | 📧 Email | 📧 Email | 📧 Email
