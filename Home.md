@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>FixFlow</h1>
 <h3>Seamless Solutions. Smarter Spaces.</h3>
 <hr>
-<p><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&amp;q=80" alt="FixFlow Banner"></p>
+<p><img src="fixflow.png" alt="FixFlow Banner"></p>
 <hr>
 <h1>📋 Project Description</h1>
 <p>FixFlow is a modern, mobile-responsive Maintenance Management System (CMMS) designed for high-density residential facilities like university dorms and apartment complexes.</p>
