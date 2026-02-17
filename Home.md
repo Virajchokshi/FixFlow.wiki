@@ -30,47 +30,47 @@ Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & 
 <p><strong>Sprint 1 Presentation</strong></p>
 <ul>
 <li>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch Sprint 1 Presentation Video</a></p>
-<p>1.1 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Sprint 1 Slides as PDF</a></p>
-<p>1.2 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Download Sprint 1 Slides as PowerPoint</a></p>
+<p><a href="#">▶ Watch Sprint 1 Presentation Video</a></p>
+<p>1.1 <a href="#">View Sprint 1 Slides as PDF</a></p>
+<p>1.2 <a href="#">Download Sprint 1 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <p><strong>Sprint 2 Presentation</strong></p>
 <ul>
 <li>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>2.1 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Sprint 2 Slides as PDF</a></p>
-<p>2.2 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Download Sprint 2 Slides as PowerPoint</a></p>
+<p><a href="#">▶ Watch Sprint 2 Presentation Video</a></p>
+<p>2.1 <a href="#">View Sprint 2 Slides as PDF</a></p>
+<p>2.2 <a href="#">Download Sprint 2 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <p><strong>Sprint 3 Presentation</strong></p>
 <ul>
 <li>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch Sprint 3 Presentation Video</a></p>
-<p>3.1 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Sprint 3 Slides as PDF</a></p>
-<p>3.2 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Download Sprint 3 Slides as PowerPoint</a></p>
+<p><a href="#">▶ Watch Sprint 3 Presentation Video</a></p>
+<p>3.1 <a href="#">View Sprint 3 Slides as PDF</a></p>
+<p>3.2 <a href="#">Download Sprint 3 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <p><strong>Sprint 4 Presentation</strong></p>
 <ul>
 <li>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch Sprint 4 Presentation Video</a></p>
-<p>4.1 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Sprint 4 Slides as PDF</a></p>
-<p>4.2 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Download Sprint 4 Slides as PowerPoint</a></p>
+<p><a href="#">▶ Watch Sprint 4 Presentation Video</a></p>
+<p>4.1 <a href="#">View Sprint 4 Slides as PDF</a></p>
+<p>4.2 <a href="#">Download Sprint 4 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
 <h2>📌 Project Board</h2>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Jira / Trello Board</a></p>
+<p><a href="#">View Jira / Trello Board</a></p>
 <hr>
 <h2>🎬 Project Demo Video</h2>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch the Full Demo</a></p>
+<p><a href="#">▶ Watch the Full Demo</a></p>
 <hr>
 <h2>📄 Technical Paper</h2>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Technical Paper</a></p>
+<p><a href="#">View Technical Paper</a></p>
 <hr>
 <h2>🤝 Team Agreement</h2>
-<p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Team Project Agreement</a></p>
+<p><a href="#">Team Project Agreement</a></p>
 <hr>
 <p><em>© 2025 FixFlow Team — CS691 Fall 2025</em></p></body></html><!--EndFragment-->
 </body>
