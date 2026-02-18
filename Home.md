@@ -35,30 +35,7 @@ Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & 
 <p>1.2 <a href="#">Download Sprint 1 Slides as PowerPoint</a></p>
 </li>
 </ul>
-<p><strong>Sprint 2 Presentation</strong></p>
-<ul>
-<li>
-<p><a href="#">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>2.1 <a href="#">View Sprint 2 Slides as PDF</a></p>
-<p>2.2 <a href="#">Download Sprint 2 Slides as PowerPoint</a></p>
-</li>
-</ul>
-<p><strong>Sprint 3 Presentation</strong></p>
-<ul>
-<li>
-<p><a href="#">▶ Watch Sprint 3 Presentation Video</a></p>
-<p>3.1 <a href="#">View Sprint 3 Slides as PDF</a></p>
-<p>3.2 <a href="#">Download Sprint 3 Slides as PowerPoint</a></p>
-</li>
-</ul>
-<p><strong>Sprint 4 Presentation</strong></p>
-<ul>
-<li>
-<p><a href="#">▶ Watch Sprint 4 Presentation Video</a></p>
-<p>4.1 <a href="#">View Sprint 4 Slides as PDF</a></p>
-<p>4.2 <a href="#">Download Sprint 4 Slides as PowerPoint</a></p>
-</li>
-</ul>
+
 <hr>
 <h2>📌 Project Board</h2>
 <p><a href="#">View Jira / Trello Board</a></p>
@@ -72,7 +49,7 @@ Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & 
 <h2>🤝 Team Agreement</h2>
 <p><a href="#">Team Project Agreement</a></p>
 <hr>
-<p><em>© 2025 FixFlow Team — CS691 Fall 2025</em></p></body></html><!--EndFragment-->
+<p><em>© 2026 FixFlow Team — CS691 Spring 2026</em></p></body></html><!--EndFragment-->
 </body>
 </html># FixFlow
 
