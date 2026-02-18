@@ -14,9 +14,9 @@
   |   |   |  
 -- | -- | -- | --
 <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
-Viraj Rajeshkumar Chokshi | Harshil Hiteshbhai Goti | Krish Kanubhai Jasani | Shriken Jigar Patel
+Harshil Hiteshbhai Goti | Shriken Jigar Patel | Viraj Rajeshkumar Chokshi | Krish Kanubhai Jasani
 Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & QA Lead
-📧 Email | 📧 Email | 📧 Email | 📧 Email
+📧hg76139@pace.edu  | 📧 sp51233n@pace.edu | 📧 vc62862n@pace.edu | 📧 kj52650n@pace.edu
 
 
 <hr>
