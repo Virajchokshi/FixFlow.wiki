@@ -42,8 +42,8 @@ Backend Lead & Secretary | Frontend Developer | Cloud & DevOps Lead | Product & 
 <ul>
 <li>
 <p><a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">▶ Watch Sprint 1 Presentation Video</a></p>
-<p>1.1 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">View Sprint 1 Slides as PDF</a></p>
-<p>1.2 <a href="https://claude.ai/chat/c60266f2-7e9f-4904-8da5-02d4b63cd6e7#">Download Sprint 1 Slides as PowerPoint</a></p>
+<p>1.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Capstone%20Project.pdf">View Sprint 1 Slides as PDF</a></p>
+<p>1.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Capstone%20Project.pptx">Download Sprint 1 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
