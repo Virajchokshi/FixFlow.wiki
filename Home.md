@@ -6,8 +6,17 @@
 <p><img src="https://github.com/Virajchokshi/FixFlow/blob/main/Fixflow.png?raw=true" alt="FixFlow Banner"></p>
 <hr>
 <h1>📋 Project Description</h1>
-<p>FixFlow is a modern, mobile-responsive Maintenance Management System (CMMS) designed for high-density residential facilities like university dorms and apartment complexes.</p>
-<p>The application streamlines the maintenance lifecycle by allowing tenants to submit photo-documented work orders instantly. Unlike traditional, fragmented systems, FixFlow centralizes these requests into an intelligent dashboard that automates prioritization, tracks technician progress in real-time, and maintains a rigorous digital audit trail for safety and compliance.</p>
+<p>FixFlow is a mobile-first maintenance management ecosystem designed
+to eliminate the inefficiencies of traditional facility reporting through a
+photo-centric, "smart triage" approach.</p>
+<p>By mandating visual evidence
+during the submission process and utilizing a backend priority engine, the
+platform automatically categorizes and ranks work orders based on
+severity, ensuring that critical issues like leaks or electrical hazards are
+addressed immediately. The system bridges the gap between residents
+and management by providing tenants with live status tracking and
+administrators with a data-rich dashboard, backed by a robust audit log
+that ensures 100% transparency and accountability for every repair.</p>
 <hr>
 <h1>👥 Team Members</h1>
 
