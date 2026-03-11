@@ -60,7 +60,7 @@ Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 <ul>
 <li>
 <p><a href="#">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/FixFlow-Maintenance-Management-System.pdf">View Sprint 2 Slides as PDF</a></p>
+<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%202.pdf">View Sprint 2 Slides as PDF</a></p>
 <p>2.2 <a href="#">Download Sprint 2 Slides as PowerPoint</a></p>
 </li>
 </ul>
