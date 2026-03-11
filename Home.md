@@ -56,8 +56,17 @@ Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 </li>
 </ul>
 <hr>
+<p><strong>Sprint 2 Presentation</strong></p>
+<ul>
+<li>
+<p><a href="#">▶ Watch Sprint 2 Presentation Video</a></p>
+<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/FixFlow-Maintenance-Management-System.pdf">View Sprint 2 Slides as PDF</a></p>
+<p>2.2 <a href="#">Download Sprint 2 Slides as PowerPoint</a></p>
+</li>
+</ul>
+<hr>
 <h2>📌 Project Board</h2>
-<p><a href="#">View Jira / Trello Board</a></p>
+<p><a href="#">ClickUp Dashboard</a></p>
 <hr>
 <h2>🤝 Team Agreement</h2>
 <p><a href="https://github.com/Virajchokshi/FixFlow/blob/main/TEAM%20PROJECT%20AGREEMENT%20(1).pdf">Team Project Agreement</a></p>
