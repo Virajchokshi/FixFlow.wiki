@@ -23,7 +23,7 @@ that ensures 100% transparency and accountability for every repair.</p>
 
   |   |   |  
 -- | -- | -- | --
-<img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
+<img src="https://github.com/Virajchokshi/FixFlow/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/shriken.jpg?raw=true" width="120" height="120"/>
 Harshil Hiteshbhai Goti | Shriken Jigar Patel | Viraj Rajeshkumar Chokshi | Krish Kanubhai Jasani
 Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 📧hg76139@pace.edu  | 📧 sp51233n@pace.edu | 📧 vc62862n@pace.edu | 📧 kj52650n@pace.edu
