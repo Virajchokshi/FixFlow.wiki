@@ -20,6 +20,7 @@ that ensures 100% transparency and accountability for every repair.</p>
 <hr>
 <h1>👥 Team Members</h1>
 
+
   |   |   |  
 -- | -- | -- | --
 <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/viraj.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/harshil.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/krish.jpg?raw=true" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/team/shriken.jpg?raw=true" width="120" height="120"/>
@@ -69,11 +70,19 @@ Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 <ul>
 <li>
 <p><a href="https://youtu.be/jEwrPFKe9gU">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20presentation.pdf">View Sprint 2 Slides as PDF</a></p>
-<p>2.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20Presentation.pptx">Download Sprint 2 Slides as PowerPoint</a></p>
+<p>3.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20presentation.pdf">View Sprint 3 Slides as PDF</a></p>
+<p>3.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20Presentation.pptx">Download Sprint 3 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
+<p><strong>Sprint 4 Presentation</strong></p>
+<ul>
+<li>
+<p><a href="https://youtu.be/jEwrPFKe9gU">▶ Watch Sprint 4 Presentation Video</a></p>
+<p>4.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20presentation.pdf">View Sprint 4 Slides as PDF</a></p>
+<p>4.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20Presentation.pptx">Download Sprint 4 Slides as PowerPoint</a></p>
+</li>
+</ul>
 <h2>📌 Project Board</h2>
 <p><a href="#">ClickUp Dashboard</a></p>
 <hr>
