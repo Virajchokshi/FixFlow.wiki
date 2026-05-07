@@ -52,8 +52,8 @@ Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 <ul>
 <li>
 <p><a href="https://www.youtube.com/watch?v=9F8dwpNf4_M">▶ Watch Sprint 1 Presentation Video</a></p>
-<p>1.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Capstone%20Project%20(1).pdf">View Sprint 1 Slides as PDF</a></p>
-<p>1.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Capstone%20Project%20(1).pptx">Download Sprint 1 Slides as PowerPoint</a></p>
+<p>1.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint1/Capstone%20Project%20(1).pdf">View Sprint 1 Slides as PDF</a></p>
+<p>1.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint1/Capstone%20Project%20(1).pptx">Download Sprint 1 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
@@ -61,17 +61,17 @@ Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 <ul>
 <li>
 <p><a href="https://youtu.be/oF_UxZIEpRM">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%202.pdf">View Sprint 2 Slides as PDF</a></p>
-<p>2.2 <a href="#">Download Sprint 2 Slides as PowerPoint</a></p>
+<p>2.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint2/Sprint%202.pdf">View Sprint 2 Slides as PDF</a></p>
+<p>2.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint2/Sprint-2.pptx">Download Sprint 2 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
 <p><strong>Sprint 3 Presentation</strong></p>
 <ul>
 <li>
-<p><a href="https://youtu.be/jEwrPFKe9gU">▶ Watch Sprint 2 Presentation Video</a></p>
-<p>3.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20presentation.pdf">View Sprint 3 Slides as PDF</a></p>
-<p>3.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint%203%20Presentation.pptx">Download Sprint 3 Slides as PowerPoint</a></p>
+<p><a href="https://youtu.be/jEwrPFKe9gU">▶ Watch Sprint 3 Presentation Video</a></p>
+<p>3.1 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint3/Sprint%203%20presentation.pdf">View Sprint 3 Slides as PDF</a></p>
+<p>3.2 <a href="https://github.com/Virajchokshi/FixFlow/blob/main/Sprint3/Sprint%203%20Presentation.pptx">Download Sprint 3 Slides as PowerPoint</a></p>
 </li>
 </ul>
 <hr>
