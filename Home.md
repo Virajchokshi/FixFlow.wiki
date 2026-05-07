@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>FixFlow</h1>
 <h3>Seamless Solutions. Smarter Spaces.</h3>
 <hr>
-<p><img src="https://github.com/Virajchokshi/FixFlow/blob/main/Fixflow.png?raw=true" alt="FixFlow Banner"></p>
+<p><img src="https://github.com/Virajchokshi/FixFlow/blob/main/General/Fixflow.png" alt="FixFlow Banner"></p>
 <hr>
 <h1>📋 Project Description</h1>
 <p>FixFlow is a mobile-first maintenance management ecosystem designed
@@ -23,7 +23,7 @@ that ensures 100% transparency and accountability for every repair.</p>
 
   |   |   |  
 -- | -- | -- | --
-<img src="https://github.com/Virajchokshi/FixFlow/blob/main/harshil.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/shriken.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/viraj.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/krish.jpg" width="120" height="120"/>
+<img src="https://github.com/Virajchokshi/FixFlow/blob/main/General/harshil.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/General/shriken.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/General/viraj.jpg" width="120" height="120"/> | <img src="https://github.com/Virajchokshi/FixFlow/blob/main/General/krish.jpg" width="120" height="120"/>
 Harshil Hiteshbhai Goti | Shriken Jigar Patel | Viraj Rajeshkumar Chokshi | Krish Kanubhai Jasani
 Backend DevOps | Frontend Developer | Cloud & DevOps | Product & QA
 📧hg76139@pace.edu  | 📧 sp51233n@pace.edu | 📧 vc62862n@pace.edu | 📧 kj52650n@pace.edu
